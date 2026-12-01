@@ -3,7 +3,7 @@
     "currency": "EUR",
     "initial_capital": 3000.0,
     "current_cash": 221.77,
-    "price_source": "investing.com(20/20)"
+    "price_source": "fallback"
   },
   "current_positions": {
     "AAPL": {
@@ -34073,6 +34073,89 @@
         }
       ],
       "reasoning": "AAPL: HOLD (deviation 0.0474 < 0.05)\nMSFT: BUY skipped (1 share @ 447.97EUR > cash 237.05EUR)\nGOOGL: HOLD (deviation 0.0300 < 0.05)\nAMZN: HOLD (deviation 0.0207 < 0.05)\nTSLA: SELL 1 @ 378.93EUR (deviation 0.0632, weight 0.050)\nJPM: HOLD (deviation 0.0388 < 0.05)\nNVDA: HOLD (deviation 0.0087 < 0.05)\nJNJ: HOLD (deviation 0.0247 < 0.05)\nV: BUY 1 @ 393.44EUR (deviation 0.0500, weight 0.050)\nKO: HOLD (deviation 0.0029 < 0.05)\nULVR.L: HOLD (deviation 0.0144 < 0.05)\nHSBA.L: HOLD (deviation 0.0365 < 0.05)\nBP.L: HOLD (deviation 0.0460 < 0.05)\nGSK.L: HOLD (deviation 0.0082 < 0.05)\nRIO.L: HOLD (deviation 0.0289 < 0.05)\nENI.MI: HOLD (deviation 0.0016 < 0.05)\nISP.MI: HOLD (deviation 0.0211 < 0.05)\nENEL.MI: HOLD (deviation 0.0067 < 0.05)\nLDO.MI: HOLD (deviation 0.0032 < 0.05)\nMONC.MI: HOLD (deviation 0.0263 < 0.05)"
+    },
+    {
+      "timestamp": "2026-12-01T05:46:11.568704+00:00",
+      "session": "sera",
+      "total_value_eur": 3347.01,
+      "current_cash": 221.77,
+      "positions": {
+        "AAPL": {
+          "shares": 1,
+          "avg_price": 258.7385
+        },
+        "AMZN": {
+          "shares": 1,
+          "avg_price": 205.8215
+        },
+        "JPM": {
+          "shares": 1,
+          "avg_price": 293.7645
+        },
+        "NVDA": {
+          "shares": 1,
+          "avg_price": 175.8684
+        },
+        "JNJ": {
+          "shares": 1,
+          "avg_price": 210.191
+        },
+        "KO": {
+          "shares": 2,
+          "avg_price": 70.6058
+        },
+        "ENI.MI": {
+          "shares": 7,
+          "avg_price": 20.795
+        },
+        "ISP.MI": {
+          "shares": 17,
+          "avg_price": 6.093
+        },
+        "ENEL.MI": {
+          "shares": 15,
+          "avg_price": 9.867
+        },
+        "LDO.MI": {
+          "shares": 3,
+          "avg_price": 48.03
+        },
+        "MONC.MI": {
+          "shares": 2,
+          "avg_price": 51.24
+        },
+        "ULVR.L": {
+          "shares": 2,
+          "avg_price": 53.5801
+        },
+        "HSBA.L": {
+          "shares": 3,
+          "avg_price": 16.9112
+        },
+        "BP.L": {
+          "shares": 2,
+          "avg_price": 5.6259
+        },
+        "GSK.L": {
+          "shares": 6,
+          "avg_price": 22.982
+        },
+        "RIO.L": {
+          "shares": 1,
+          "avg_price": 83.2611
+        },
+        "GOOGL": {
+          "shares": 1,
+          "avg_price": 309.4533
+        },
+        "V": {
+          "shares": 1,
+          "avg_price": 393.4382
+        }
+      },
+      "prices_used": {},
+      "transactions": [],
+      "reasoning": "ATTENZIONE: tutti i prezzi sono fallback. Trading disabilitato, solo report."
     }
   ]
 }
