@@ -2,9 +2,9 @@
   "strategy": "equal_weight",
   "metadata": {
     "initial_capital": 3000.0,
-    "current_cash": 622.16,
-    "price_source": "fallback",
-    "fees_paid": 17.1554
+    "current_cash": 200.88,
+    "price_source": "investing.com(20/20)",
+    "fees_paid": 17.5763
   },
   "current_positions": {
     "AAPL": {
@@ -74,6 +74,10 @@
     "GOOGL": {
       "shares": 1,
       "avg_price": 309.4533
+    },
+    "MSFT": {
+      "shares": 1,
+      "avg_price": 420.8559
     }
   },
   "iterations_log": [
@@ -38672,6 +38676,126 @@
         "ULVR.L",
         "V"
       ]
+    },
+    {
+      "timestamp": "2026-12-10T05:41:13.271756+00:00",
+      "session": "sera",
+      "total_value_eur": 3335.15,
+      "current_cash": 200.88,
+      "positions": {
+        "AAPL": {
+          "shares": 1,
+          "avg_price": 258.7385
+        },
+        "AMZN": {
+          "shares": 1,
+          "avg_price": 205.8215
+        },
+        "JPM": {
+          "shares": 1,
+          "avg_price": 293.7645
+        },
+        "NVDA": {
+          "shares": 1,
+          "avg_price": 175.8684
+        },
+        "JNJ": {
+          "shares": 1,
+          "avg_price": 210.191
+        },
+        "KO": {
+          "shares": 2,
+          "avg_price": 70.6058
+        },
+        "ENI.MI": {
+          "shares": 7,
+          "avg_price": 20.795
+        },
+        "ISP.MI": {
+          "shares": 17,
+          "avg_price": 6.093
+        },
+        "ENEL.MI": {
+          "shares": 15,
+          "avg_price": 9.867
+        },
+        "LDO.MI": {
+          "shares": 3,
+          "avg_price": 48.03
+        },
+        "MONC.MI": {
+          "shares": 2,
+          "avg_price": 51.24
+        },
+        "ULVR.L": {
+          "shares": 2,
+          "avg_price": 53.5801
+        },
+        "HSBA.L": {
+          "shares": 3,
+          "avg_price": 16.9112
+        },
+        "BP.L": {
+          "shares": 2,
+          "avg_price": 5.6259
+        },
+        "GSK.L": {
+          "shares": 6,
+          "avg_price": 22.982
+        },
+        "RIO.L": {
+          "shares": 1,
+          "avg_price": 83.2611
+        },
+        "GOOGL": {
+          "shares": 1,
+          "avg_price": 309.4533
+        },
+        "MSFT": {
+          "shares": 1,
+          "avg_price": 420.8559
+        }
+      },
+      "prices_used": {
+        "AAPL": 352.27,
+        "AMZN": 257.55,
+        "BP.L": 567.0,
+        "ENEL.MI": 9.89,
+        "ENI.MI": 24.51,
+        "GOOGL": 282.54,
+        "GSK.L": 2031.0,
+        "HSBA.L": 1245.4,
+        "ISP.MI": 5.685,
+        "JNJ": 266.58,
+        "JPM": 312.69,
+        "KO": 96.08,
+        "LDO.MI": 55.94,
+        "MONC.MI": 38.35,
+        "MSFT": 457.89,
+        "NVDA": 132.82,
+        "RIO.L": 6121.0,
+        "TSLA": 349.02,
+        "ULVR.L": 5132.0,
+        "V": 439.72
+      },
+      "transactions": [
+        {
+          "action": "BUY",
+          "ticker": "MSFT",
+          "shares": 1,
+          "price_eur": 420.8559,
+          "total_cost_eur": 420.86,
+          "fee_eur": 0.4209
+        }
+      ],
+      "reasoning": "AAPL: HOLD (deviation 0.0471 < 0.05)\nMSFT: BUY 1 @ 420.86EUR (deviation 0.0500, weight 0.050)\nGOOGL: HOLD (deviation 0.0279 < 0.05)\nAMZN: HOLD (deviation 0.0210 < 0.05)\nTSLA: BUY skipped (1 share @ 320.79EUR > cash 200.88EUR)\nJPM: HOLD (deviation 0.0362 < 0.05)\nNVDA: HOLD (deviation 0.0134 < 0.05)\nJNJ: HOLD (deviation 0.0235 < 0.05)\nV: BUY skipped (1 share @ 404.16EUR > cash 200.88EUR)\nKO: HOLD (deviation 0.0029 < 0.05)\nULVR.L: HOLD (deviation 0.0131 < 0.05)\nHSBA.L: HOLD (deviation 0.0366 < 0.05)\nBP.L: HOLD (deviation 0.0459 < 0.05)\nGSK.L: HOLD (deviation 0.0062 < 0.05)\nRIO.L: HOLD (deviation 0.0280 < 0.05)\nENI.MI: HOLD (deviation 0.0014 < 0.05)\nISP.MI: HOLD (deviation 0.0210 < 0.05)\nENEL.MI: HOLD (deviation 0.0055 < 0.05)\nLDO.MI: HOLD (deviation 0.0003 < 0.05)\nMONC.MI: HOLD (deviation 0.0270 < 0.05)",
+      "fx_rates": {
+        "USD": 0.91912,
+        "GBp": 0.011992,
+        "EUR": 1.0
+      },
+      "stale_tickers": [],
+      "fees_eur": 0.4209
     }
   ]
 }
