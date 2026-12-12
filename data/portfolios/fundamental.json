@@ -3,7 +3,7 @@
   "metadata": {
     "initial_capital": 3000.0,
     "current_cash": 432.75,
-    "price_source": "fallback",
+    "price_source": "investing.com(20/20)",
     "fees_paid": 2.7137
   },
   "current_positions": {
@@ -33281,6 +33281,109 @@
         "ULVR.L",
         "V"
       ]
+    },
+    {
+      "timestamp": "2026-12-12T07:40:48.695760+00:00",
+      "session": "mattina",
+      "total_value_eur": 3401.52,
+      "current_cash": 432.75,
+      "positions": {
+        "JNJ": {
+          "shares": 1,
+          "avg_price": 210.191
+        },
+        "KO": {
+          "shares": 2,
+          "avg_price": 80.8974
+        },
+        "ISP.MI": {
+          "shares": 31,
+          "avg_price": 6.112
+        },
+        "ULVR.L": {
+          "shares": 5,
+          "avg_price": 53.5801
+        },
+        "GSK.L": {
+          "shares": 13,
+          "avg_price": 23.2069
+        },
+        "ENI.MI": {
+          "shares": 5,
+          "avg_price": 23.6416
+        },
+        "ENEL.MI": {
+          "shares": 22,
+          "avg_price": 9.4421
+        },
+        "HSBA.L": {
+          "shares": 7,
+          "avg_price": 17.8471
+        },
+        "BP.L": {
+          "shares": 2,
+          "avg_price": 6.0635
+        },
+        "LDO.MI": {
+          "shares": 3,
+          "avg_price": 51.9
+        },
+        "RIO.L": {
+          "shares": 1,
+          "avg_price": 88.4635
+        },
+        "GOOGL": {
+          "shares": 1,
+          "avg_price": 303.3188
+        },
+        "AMZN": {
+          "shares": 1,
+          "avg_price": 222.1003
+        },
+        "MONC.MI": {
+          "shares": 5,
+          "avg_price": 43.25
+        },
+        "JPM": {
+          "shares": 1,
+          "avg_price": 302.2485
+        },
+        "NVDA": {
+          "shares": 1,
+          "avg_price": 189.2336
+        }
+      },
+      "prices_used": {
+        "AAPL": 338.65,
+        "AMZN": 252.39,
+        "BP.L": 570.1,
+        "ENEL.MI": 9.988,
+        "ENI.MI": 24.55,
+        "GOOGL": 268.85,
+        "GSK.L": 1966.0,
+        "HSBA.L": 1245.0,
+        "ISP.MI": 5.683,
+        "JNJ": 258.48,
+        "JPM": 302.9,
+        "KO": 94.18,
+        "LDO.MI": 57.32,
+        "MONC.MI": 37.19,
+        "MSFT": 439.91,
+        "NVDA": 127.53,
+        "RIO.L": 6141.0,
+        "TSLA": 349.17,
+        "ULVR.L": 5045.0,
+        "V": 429.4
+      },
+      "transactions": [],
+      "reasoning": "AAPL: HOLD (deviation 0.0393 < 0.05)\nMSFT: HOLD (deviation 0.0465 < 0.05)\nGOOGL: HOLD (deviation 0.0200 < 0.05)\nAMZN: HOLD (deviation 0.0222 < 0.05)\nTSLA: HOLD (deviation 0.0000 < 0.05)\nJPM: HOLD (deviation 0.0192 < 0.05)\nNVDA: HOLD (deviation 0.0321 < 0.05)\nJNJ: HOLD (deviation 0.0294 < 0.05)\nV: HOLD (deviation 0.0458 < 0.05)\nKO: HOLD (deviation 0.0112 < 0.05)\nULVR.L: HOLD (deviation 0.0306 < 0.05)\nHSBA.L: HOLD (deviation 0.0292 < 0.05)\nBP.L: HOLD (deviation 0.0481 < 0.05)\nGSK.L: HOLD (deviation 0.0306 < 0.05)\nRIO.L: HOLD (deviation 0.0425 < 0.05)\nENI.MI: HOLD (deviation 0.0214 < 0.05)\nISP.MI: HOLD (deviation 0.0100 < 0.05)\nENEL.MI: HOLD (deviation 0.0391 < 0.05)\nLDO.MI: HOLD (deviation 0.0041 < 0.05)\nMONC.MI: HOLD (deviation 0.0107 < 0.05)",
+      "fx_rates": {
+        "USD": 0.92421,
+        "GBp": 0.011975,
+        "EUR": 1.0
+      },
+      "stale_tickers": [],
+      "fees_eur": 0.0
     }
   ]
 }
