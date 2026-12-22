@@ -2,9 +2,9 @@
   "strategy": "momentum",
   "metadata": {
     "initial_capital": 3000.0,
-    "current_cash": 450.7,
+    "current_cash": 203.53,
     "price_source": "investing.com(20/20)",
-    "fees_paid": 23.3488
+    "fees_paid": 23.5957
   },
   "current_positions": {
     "V": {
@@ -42,6 +42,10 @@
     "ENEL.MI": {
       "shares": 31,
       "avg_price": 9.964
+    },
+    "AMZN": {
+      "shares": 1,
+      "avg_price": 246.923
     }
   },
   "iterations_log": [
@@ -30135,6 +30139,94 @@
       },
       "stale_tickers": [],
       "fees_eur": 0.2373
+    },
+    {
+      "timestamp": "2026-12-22T20:50:12.402867+00:00",
+      "session": "sera",
+      "total_value_eur": 3167.19,
+      "current_cash": 203.53,
+      "positions": {
+        "V": {
+          "shares": 1,
+          "avg_price": 288.7884
+        },
+        "GSK.L": {
+          "shares": 13,
+          "avg_price": 22.4515
+        },
+        "KO": {
+          "shares": 4,
+          "avg_price": 80.8036
+        },
+        "BP.L": {
+          "shares": 31,
+          "avg_price": 6.7193
+        },
+        "AAPL": {
+          "shares": 1,
+          "avg_price": 321.9374
+        },
+        "ULVR.L": {
+          "shares": 3,
+          "avg_price": 59.7652
+        },
+        "TSLA": {
+          "shares": 1,
+          "avg_price": 320.7913
+        },
+        "ENI.MI": {
+          "shares": 13,
+          "avg_price": 23.325
+        },
+        "ENEL.MI": {
+          "shares": 31,
+          "avg_price": 9.964
+        },
+        "AMZN": {
+          "shares": 1,
+          "avg_price": 246.923
+        }
+      },
+      "prices_used": {
+        "AAPL": 337.76,
+        "MSFT": 452.15,
+        "GOOGL": 282.49,
+        "AMZN": 264.38,
+        "TSLA": 393.33,
+        "JPM": 304.23,
+        "NVDA": 141.22,
+        "JNJ": 254.11,
+        "V": 428.21,
+        "KO": 93.38,
+        "ULVR.L": 5011.0,
+        "HSBA.L": 1192.0,
+        "BP.L": 545.9,
+        "GSK.L": 1876.0,
+        "RIO.L": 6003.0,
+        "ENI.MI": 23.63,
+        "ISP.MI": 5.611,
+        "ENEL.MI": 9.843,
+        "LDO.MI": 56.94,
+        "MONC.MI": 35.61
+      },
+      "transactions": [
+        {
+          "action": "BUY",
+          "ticker": "AMZN",
+          "shares": 1,
+          "price_eur": 246.923,
+          "total_cost_eur": 246.92,
+          "fee_eur": 0.2469
+        }
+      ],
+      "reasoning": "AAPL: HOLD (deviation 0.0004 < 0.05)\nMSFT: HOLD (deviation 0.0000 < 0.05)\nGOOGL: HOLD (deviation 0.0000 < 0.05)\nAMZN: BUY 1 @ 246.92EUR (deviation 0.1000, weight 0.100)\nTSLA: HOLD (deviation 0.0160 < 0.05)\nJPM: HOLD (deviation 0.0000 < 0.05)\nNVDA: HOLD (deviation 0.0000 < 0.05)\nJNJ: HOLD (deviation 0.0000 < 0.05)\nV: HOLD (deviation 0.0263 < 0.05)\nKO: HOLD (deviation 0.0101 < 0.05)\nULVR.L: HOLD (deviation 0.0433 < 0.05)\nHSBA.L: HOLD (deviation 0.0000 < 0.05)\nBP.L: HOLD (deviation 0.0362 < 0.05)\nGSK.L: HOLD (deviation 0.0081 < 0.05)\nRIO.L: HOLD (deviation 0.0000 < 0.05)\nENI.MI: HOLD (deviation 0.0030 < 0.05)\nISP.MI: HOLD (deviation 0.0000 < 0.05)\nENEL.MI: HOLD (deviation 0.0037 < 0.05)\nLDO.MI: HOLD (deviation 0.0000 < 0.05)\nMONC.MI: HOLD (deviation 0.0000 < 0.05)",
+      "fx_rates": {
+        "EUR": 1.0,
+        "GBp": 0.011941,
+        "USD": 0.93397
+      },
+      "stale_tickers": [],
+      "fees_eur": 0.2469
     }
   ]
 }
