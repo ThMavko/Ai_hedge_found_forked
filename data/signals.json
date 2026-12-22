@@ -405,194 +405,194 @@
   },
   "momentum": {
     "AAPL": {
-      "n_obs": 114,
+      "n_obs": 115,
       "source": "price_history",
-      "return_1m": -0.0371,
-      "return_3m": 0.1006
+      "return_1m": -0.0099,
+      "return_3m": 0.1065
     },
     "MSFT": {
-      "n_obs": 114,
+      "n_obs": 115,
       "source": "price_history",
-      "return_1m": -0.2213,
-      "return_3m": -0.1288
+      "return_1m": -0.1411,
+      "return_3m": -0.0883
     },
     "GOOGL": {
-      "n_obs": 114,
+      "n_obs": 115,
       "source": "price_history",
-      "return_1m": -0.2525,
-      "return_3m": -0.2235
+      "return_1m": -0.169,
+      "return_3m": -0.1839
     },
     "AMZN": {
-      "n_obs": 114,
+      "n_obs": 115,
       "source": "price_history",
-      "return_1m": -0.0334,
-      "return_3m": -0.0524
+      "return_1m": 0.0621,
+      "return_3m": -0.0028
     },
     "TSLA": {
-      "n_obs": 114,
+      "n_obs": 115,
       "source": "price_history",
-      "return_1m": -0.0297,
-      "return_3m": 0.1071
+      "return_1m": 0.1211,
+      "return_3m": 0.157
     },
     "JPM": {
-      "n_obs": 114,
+      "n_obs": 115,
       "source": "price_history",
-      "return_1m": -0.1131,
-      "return_3m": -0.1947
+      "return_1m": -0.1019,
+      "return_3m": -0.1622
     },
     "NVDA": {
-      "n_obs": 114,
+      "n_obs": 115,
       "source": "price_history",
-      "return_1m": -0.4529,
-      "return_3m": -0.4477
+      "return_1m": -0.3414,
+      "return_3m": -0.3725
     },
     "JNJ": {
-      "n_obs": 114,
+      "n_obs": 115,
       "source": "price_history",
-      "return_1m": 0.037,
-      "return_3m": -0.0002
+      "return_1m": -0.0054,
+      "return_3m": -0.0256
     },
     "V": {
-      "n_obs": 114,
+      "n_obs": 115,
       "source": "price_history",
-      "return_1m": 0.0953,
-      "return_3m": 0.1927
+      "return_1m": 0.069,
+      "return_3m": 0.1717
     },
     "KO": {
-      "n_obs": 114,
+      "n_obs": 115,
       "source": "price_history",
-      "return_1m": 0.0399,
-      "return_3m": 0.0839
+      "return_1m": 0.0032,
+      "return_3m": 0.0746
     },
     "ULVR.L": {
-      "n_obs": 116,
+      "n_obs": 117,
       "source": "price_history",
-      "return_1m": 0.0814,
-      "return_3m": 0.1229
+      "return_1m": 0.0091,
+      "return_3m": 0.0826
     },
     "HSBA.L": {
-      "n_obs": 116,
+      "n_obs": 117,
       "source": "price_history",
-      "return_1m": -0.1513,
-      "return_3m": -0.2097
+      "return_1m": -0.1653,
+      "return_3m": -0.2188
     },
     "BP.L": {
-      "n_obs": 116,
+      "n_obs": 117,
       "source": "price_history",
-      "return_1m": -0.0997,
-      "return_3m": 0.0276
+      "return_1m": -0.1111,
+      "return_3m": 0.045
     },
     "GSK.L": {
-      "n_obs": 116,
+      "n_obs": 117,
       "source": "price_history",
-      "return_1m": 0.1049,
-      "return_3m": 0.0426
+      "return_1m": 0.0072,
+      "return_3m": 0.0105
     },
     "RIO.L": {
-      "n_obs": 116,
+      "n_obs": 117,
       "source": "price_history",
-      "return_1m": -0.1615,
-      "return_3m": -0.2138
+      "return_1m": -0.1193,
+      "return_3m": -0.1623
     },
     "ENI.MI": {
-      "n_obs": 117,
+      "n_obs": 118,
       "source": "price_history",
-      "return_1m": -0.0901,
-      "return_3m": -0.0048
+      "return_1m": -0.0896,
+      "return_3m": 0.0086
     },
     "ISP.MI": {
-      "n_obs": 117,
+      "n_obs": 118,
       "source": "price_history",
-      "return_1m": -0.0962,
-      "return_3m": -0.1843
+      "return_1m": -0.0873,
+      "return_3m": -0.1888
     },
     "ENEL.MI": {
-      "n_obs": 117,
+      "n_obs": 118,
       "source": "price_history",
-      "return_1m": 0.1075,
-      "return_3m": 0.0284
+      "return_1m": 0.0714,
+      "return_3m": 0.0367
     },
     "LDO.MI": {
-      "n_obs": 117,
+      "n_obs": 118,
       "source": "price_history",
-      "return_1m": 0.1981,
-      "return_3m": -0.0484
+      "return_1m": 0.1293,
+      "return_3m": -0.0494
     },
     "MONC.MI": {
-      "n_obs": 117,
+      "n_obs": 118,
       "source": "price_history",
-      "return_1m": -0.1465,
-      "return_3m": -0.2448
+      "return_1m": -0.1766,
+      "return_3m": -0.2724
     }
   },
-  "sentiment_updated": "2026-12-21T13:27:29.012652+00:00",
+  "sentiment_updated": "2026-12-22T12:56:07.577794+00:00",
   "fundamentals_updated": "2026-12-08T17:03:06.169459+00:00",
   "volatility": {
     "AAPL": {
-      "vol_60d": 0.2534
+      "vol_60d": 0.2536
     },
     "MSFT": {
-      "vol_60d": 0.2948
+      "vol_60d": 0.3175
     },
     "GOOGL": {
-      "vol_60d": 0.407
+      "vol_60d": 0.4273
     },
     "AMZN": {
-      "vol_60d": 0.3415
+      "vol_60d": 0.3529
     },
     "TSLA": {
-      "vol_60d": 0.5573
+      "vol_60d": 0.5824
     },
     "JPM": {
-      "vol_60d": 0.2115
+      "vol_60d": 0.2245
     },
     "NVDA": {
-      "vol_60d": 0.594
+      "vol_60d": 0.6694
     },
     "JNJ": {
-      "vol_60d": 0.2665
+      "vol_60d": 0.2607
     },
     "V": {
-      "vol_60d": 0.2431
+      "vol_60d": 0.242
     },
     "KO": {
-      "vol_60d": 0.1949
+      "vol_60d": 0.1905
     },
     "ULVR.L": {
-      "vol_60d": 0.2305
+      "vol_60d": 0.235
     },
     "HSBA.L": {
-      "vol_60d": 0.293
+      "vol_60d": 0.2943
     },
     "BP.L": {
-      "vol_60d": 0.3731
+      "vol_60d": 0.3693
     },
     "GSK.L": {
-      "vol_60d": 0.3328
+      "vol_60d": 0.3396
     },
     "RIO.L": {
-      "vol_60d": 0.3621
+      "vol_60d": 0.3639
     },
     "ENEL.MI": {
-      "vol_60d": 0.1981
+      "vol_60d": 0.1999
     },
     "ENI.MI": {
-      "vol_60d": 0.3189
+      "vol_60d": 0.32
     },
     "ISP.MI": {
-      "vol_60d": 0.3297
+      "vol_60d": 0.3291
     },
     "LDO.MI": {
-      "vol_60d": 0.3451
+      "vol_60d": 0.3448
     },
     "MONC.MI": {
-      "vol_60d": 0.3287
+      "vol_60d": 0.3352
     },
     "SPY": {
-      "vol_60d": 0.2125
+      "vol_60d": 0.2268
     },
     "SWDA.MI": {
-      "vol_60d": 0.1709
+      "vol_60d": 0.1815
     }
   },
   "trend": {}
